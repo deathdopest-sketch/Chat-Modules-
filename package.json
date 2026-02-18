@@ -1,0 +1,22 @@
+{
+  "name": "bot-upgrade-modules",
+  "version": "1.0.0",
+  "description": "Modular AI bot upgrade system — drop-in modules for StumbleChat bots and beyond",
+  "main": "index.js",
+  "keywords": [
+    "bot",
+    "stumblechat",
+    "ai",
+    "modules",
+    "nlu",
+    "memory",
+    "personality"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "test": "node src/bots/deb/system_integration_tests.js"
+  }
+}
